@@ -1,6 +1,6 @@
 ## Almacenamiento de páginas candidatas en sessionStorage
 
-_Función `saveCandidates()`_
+_Función `saveCandidates()` en `initializeEdition()`_
 
 Al cargarse el sitio con el script en ejecución, se muestra un popup de confirmación donde se puede seleccionar si el usuario desea almacenar las páginas candidatas en el sessionStorage, de modo que luego pueda navegar en caso de perder la conexión.
 Si se selecciona la opción positiva, se realizan los pasos listados a continuación:
@@ -12,7 +12,7 @@ Si se selecciona la opción positiva, se realizan los pasos listados a continuac
 
 ## Prevención de navegación sin conexión
 
-_Función `checkStatus()`_
+_Función `checkStatus()` en `initializeEdition()`_
 
 Puesto que la experiencia del usuario debe ser optimizada, se detecta mediante el script si hubo una pérdida de conexión. En ese caso, se interceptan las acciones relacionadas con clicks a los diferentes elementos de tipo `<a>` de la página actual y los _submits_ en los distintos elementos de tipo `<form>`. 
 En el primer caso, al hacer click sin conexión se muestra una alerta que dice lo siguiente: '_Error de conexión: desea continuar la navegación?_'. Si el usuario decide aceptar, se comprueba si la página de destino `href` se encuentra almacenada en el sessionStorage. De ser así, se carga el contenido previamente almacenado y se muestra al usuario, con las limitaciones correspondientes al estilo (las hojas de estilos no podrán ser importadas) y sin modificarse la ruta en la barra de direcciones.
