@@ -5,7 +5,8 @@ Las funciones de `confirm` y `alert` permiten mostrar popups del navegador al us
 Devuelve el status de la conexión del navegador. Retorna un valor de tipo _boolean_, que valdrá _true_ en caso de encontrarse en línea.
 
 ## preventDefault() y stopImmediatePropagation()
-La función 
+La función `preventDefault()` cancela la acción (por defecto) asociada al evento si esta es cancelable, sin detener el resto del funcionamiento del evento, es decir, puede ser llamado de nuevo.
+Cuando se asocian múltiples controladores de evento a un elemento, estos se ejecutan en el orden en el que se asociaron. `stopImmediatePropagation()` hace que se detengan las llamadas a los controladores subsecuentes. Esta función no sólo evita que se ejecuten el resto de controladores de evento asociados a ese elemento, sino que también llama a `stopPropagation()`, por lo que se evita que se llame a los controladores de evento de los ancestros.
 
 ## sessionStorage
 La propiedad sessionStorage es similar a localStorage, la única diferencia es que la información almacenada en localStorage no posee tiempo de expiración, por el contrario la información almacenada en sessionStorage es eliminada al finalizar la sesión de la página (cerrar la pestaña o el navegador). Los objetos se almacenan junto con una clave o _key_ que permite recuperarlos.
@@ -13,14 +14,14 @@ La propiedad sessionStorage es similar a localStorage, la única diferencia es q
 ## AJAX request
 Permite enviar _requests_ a un servidor especificado, dentro del dominio actual. A continuación se detallan los parámetros utilizados en este caso.
 
-`$.ajax({
-    async': false, // Sincrónicamente, de manera que se detenga la navegación hasta almacenar los datos (y que los mismos puedan utilizarse fuera de la request).
-    'type': "GET",
-    'url': $urlAux,
-    'success': function (data) {
-        //Contenido de la función
-    }
-});`
+    $.ajax({
+        'async': false,
+        'type': "GET",
+        'url': $urlAux,
+        'success': function (data) {
+            //Contenido de la función
+        }
+    });
 
 El parámetro `async` en _false_ determina que la request se hará de manera sincrónica, de manera que la navegación se detenga hasta almacenar los datos.
 Además, el parámetro `type` define el tipo de request que se hará (GET o POST) hacia el servidor especificado.
