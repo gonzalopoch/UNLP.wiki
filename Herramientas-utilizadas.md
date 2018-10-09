@@ -9,7 +9,7 @@ La función `preventDefault()` cancela la acción (por defecto) asociada al even
 Cuando se asocian múltiples controladores de evento a un elemento, estos se ejecutan en el orden en el que se asociaron. `stopImmediatePropagation()` hace que se detengan las llamadas a los controladores subsecuentes. Esta función no sólo evita que se ejecuten el resto de controladores de evento asociados a ese elemento, sino que también llama a `stopPropagation()`, por lo que se evita que se llame a los controladores de evento de los ancestros.
 
 ## sessionStorage
-La propiedad sessionStorage es similar a localStorage, la única diferencia es que la información almacenada en localStorage no posee tiempo de expiración, por el contrario la información almacenada en sessionStorage es eliminada al finalizar la sesión de la página (cerrar la pestaña o el navegador). Los objetos se almacenan junto con una clave o _key_ que permite recuperarlos.
+La propiedad _sessionStorage_ es similar a _localStorage_, la única diferencia es que la información almacenada en _localStorage_ no posee tiempo de expiración, por el contrario la información almacenada en _sessionStorage_ es eliminada al finalizar la sesión de la página (cerrar la pestaña o el navegador). Los objetos se almacenan junto con una clave o _key_ que permite recuperarlos.
 
 ## AJAX request
 Permite enviar _requests_ a un servidor especificado, dentro del dominio actual. A continuación se detallan los parámetros utilizados en este caso.
