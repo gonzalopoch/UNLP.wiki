@@ -29,4 +29,4 @@ Por otra parte, `url` especifica la ruta hacia la que se deberá apuntar la requ
 Por último, `success` indica la porción de código o función que se ejecutará en el caso de que la request se haya producido con éxito. Dentro de los parámetros, se trabaja en este caso con `data` que contiene el código HTML que conforma la página de la url especificada.
 
 ## location.hostname y location.href
-También conocidas como `window.location.hostname` y `window.location.href`, estas dos funciones retornan un _string_ que contiene el hostname correspondiente al sitio actual (aquí, por ejemplo, 'github.com') y un _string_ que contiene la ruta completa de la página actual (en este caso, 'https://github.com/gonzalopoch/UNLP/wiki/Herramientas-utilizadas'), respectivamente.
+También conocidas como `window.location.hostname` y `window.location.href`, estas dos funciones retornan un _string_ que contiene el hostname correspondiente al sitio actual (aquí, por ejemplo, 'github.com') y un _string_ que contiene la ruta completa de la página actual (en este caso, 'https:\\github.com\gonzalopoch\UNLP\wiki\Herramientas-utilizadas'), respectivamente.
