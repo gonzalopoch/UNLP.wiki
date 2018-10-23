@@ -7,6 +7,7 @@ Devuelve el status de la conexión del navegador. Retorna un valor de tipo _bool
 ## preventDefault() y stopImmediatePropagation()
 La función `preventDefault()` cancela la acción (por defecto) asociada al evento si esta es cancelable, sin detener el resto del funcionamiento del evento, es decir, puede ser llamado de nuevo.
 Cuando se asocian múltiples controladores de evento a un elemento, estos se ejecutan en el orden en el que se asociaron. `stopImmediatePropagation()` hace que se detengan las llamadas a los controladores subsecuentes. Esta función no sólo evita que se ejecuten el resto de controladores de evento asociados a ese elemento, sino que también llama a `stopPropagation()`, por lo que se evita que se llame a los controladores de evento de los ancestros.
+
 [Stack Overflow - What's the difference between event.stopPropagation and event.preventDefault?](https://stackoverflow.com/questions/5963669/whats-the-difference-between-event-stoppropagation-and-event-preventdefault)
 ## sessionStorage
 La propiedad _sessionStorage_ es similar a _localStorage_, la única diferencia es que la información almacenada en _localStorage_ no posee tiempo de expiración, por el contrario la información almacenada en _sessionStorage_ es eliminada al finalizar la sesión de la página (cerrar la pestaña o el navegador). Los objetos se almacenan junto con una clave o _key_ que permite recuperarlos.
